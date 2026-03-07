@@ -1,0 +1,27 @@
+{
+  "name": "trustlayer-base",
+  "version": "1.0.0",
+  "description": "TrustLayer – Decentralized on-chain reputation protocol built on Base.",
+  "main": "hardhat.config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Afrozedev05/trustlayer-base.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Afrozedev05/trustlayer-base/issues"
+  },
+  "homepage": "https://github.com/Afrozedev05/trustlayer-base#readme",
+  "devDependencies": {
+    "hardhat": "^3.1.11"
+  },
+  "type": "module"
+}
